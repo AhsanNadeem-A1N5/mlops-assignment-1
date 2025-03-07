@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from flask import Flask, request, jsonify
 from sklearn.datasets import load_iris
 from sklearn.cluster import KMeans
